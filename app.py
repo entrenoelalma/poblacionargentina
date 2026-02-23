@@ -6,9 +6,9 @@ import streamlit as st
 import pandas as pd
 import numpy as np
 
-# =====================================================
+# ======================================================
 # 1. DATOS DE CENSO (ficticios pero realistas)
-# =====================================================
+# ======================================================
 @st.cache_data  # <- IMPORTANTE: guarda en caché para que no recalcule siempre
 def cargar_datos_censo():
     """
@@ -192,3 +192,4 @@ st.subheader("🔮 **Proyecciones 2030**")
 df_2030 = df_completo[df_completo["anio"] == 2030]
 if not df_2030.empty:
     st.dataframe(df_2030[["ciudad", "poblacion"]], use_container_width=True)
+
